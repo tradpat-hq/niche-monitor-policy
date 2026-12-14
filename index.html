@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niche Monitor</title>
+<style>
+  :root { color-scheme: light dark; --ink: #14171d; --muted: #5b6472; --paper: #fff; --line: #e5e7eb; --link: #3d5200; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #f3f5f8; --muted: #9aa3b2; --paper: #0f1115; --line: #2a2f38; --link: #c6f24e; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 Inter, system-ui, sans-serif; }
+  header, main, footer { max-width: 720px; margin: 0 auto; padding: 24px 20px; }
+  header { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; border-bottom: 1px solid var(--line); }
+  header strong { font-size: 22px; margin-right: auto; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 24px 0 12px; }
+  h2 { font-size: 23px; margin: 48px 0 8px; }
+  a { color: var(--link); }
+  li { margin: 10px 0; }
+  .muted, footer { color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>Niche Monitor</strong>
+  <a href="#privacy">Privacy Policy</a>
+  <a href="#terms">Terms of Service</a>
+</header>
+<main>
+  <h1>A private research tool that uses YouTube API Services</h1>
+  <p>Niche Monitor studies public YouTube videos to learn which topics give new channels a realistic chance to reach viewers. Its operator, Evgen Romaniuk, uses it to choose subjects for their own channel. It is an internal tool: it is not offered to the public, has no user accounts and earns no revenue.</p>
+  <p>Comparison figures, topic tags, outlooks and revenue estimates are calculated by Niche Monitor. They are not provided or approved by YouTube or Google.</p>
+
+  <h2 id="privacy">Privacy Policy</h2>
+  <p class="muted">Last updated: 15 December 2026</p>
+  <ul>
+    <li><b>YouTube API Services.</b> Niche Monitor uses YouTube API Services. Its operator is bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google describes its handling of data in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    <li><b>What we access.</b> Public data only: video titles, descriptions, tags, cover images, publication dates, durations, view counts and the &ldquo;made for kids&rdquo; mark; channel names, creation dates, subscriber, video and view counts. We never ask anyone to sign in and do not access private data.</li>
+    <li><b>How we use it.</b> To calculate our own comparison figures, weekly outlooks and revenue estimates per topic, and to add our own topic and style tags.</li>
+    <li><b>Who processes it.</b> Titles, tags, public video links and our calculated figures are sent to the Google Gemini API for tagging and topic suggestions. Results are kept in a private Google Sheet. We do not sell or share the data.</li>
+    <li><b>How long we keep it.</b> Rows about videos and channels are deleted automatically after 28 days. Weekly results per topic, which contain only our own topic names and calculated figures, are kept for 12 months. Listed videos that are no longer available on YouTube are removed at the next daily run.</li>
+    <li><b>Visitors of this page.</b> The page itself sets no cookies and has no analytics. The hosting provider may log technical data such as IP addresses.</li>
+    <li><b>Contact and deletion.</b> Write to <a href="mailto:admin@tradpat.com">admin@tradpat.com</a>. We delete data about your channel within 7 days of your request.</li>
+  </ul>
+
+  <h2 id="terms">Terms of Service</h2>
+  <p>Niche Monitor is an internal tool and is not offered to third parties. Its operator follows the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+</main>
+<footer>Niche Monitor is not affiliated with or endorsed by YouTube or Google.</footer>
+</body>
+</html>
